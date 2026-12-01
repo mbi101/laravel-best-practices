@@ -72,6 +72,7 @@ Found a mistake or have a pattern that saved you in production? Contributions ar
 1. Fork the repo and create a branch.
 2. Add your tip as `tips/NN-short-name.md` using the same format: **title, one-line rule, example**.
 3. Add it to the table above and open a pull request.
+4. Once it's merged, add yourself to the Contributors list below.
 
 ## Contributors
 
